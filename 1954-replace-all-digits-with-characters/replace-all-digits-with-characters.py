@@ -8,4 +8,6 @@ class Solution:
             else:
                 new = new + s[i]
         return new
+
+        #note ord() gives ascii value of a character and chr() turns an ascii value back to corresponding character 
         
