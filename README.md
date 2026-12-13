@@ -1,2 +1,5 @@
 # YeetCode
-My solutions to LeetCode problems, written in Python.
+
+My LeetCode solutions, one yeet at a time.
+
+**Language:** Python
