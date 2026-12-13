@@ -15,6 +15,5 @@ class Solution:
             
             if fast == slow:
                 return True
-                break
         return False
         
