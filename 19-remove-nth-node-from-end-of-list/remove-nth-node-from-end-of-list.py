@@ -21,7 +21,7 @@ class Solution:
             first = first.next
             second = second.next
 
-        # this is for when the nth last element is the first element of the list in which case the pointer 'first' ends up being None due to the headstart from the while loop
+        # this is for when the nth last element is the first element of the list in which case the pointer 'first' ends up being None due to the headstart from the for loop
         if first is None:
             head = second.next
             second.next = None
