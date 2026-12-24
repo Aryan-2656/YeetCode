@@ -1,17 +1,16 @@
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:
         
-        current = 0
-        
-        while current < len(nums):
-            for i in range(len(nums)):
-                if i == current:
-                    pass
-                else:
-                    if nums[i] + nums[current] == target:
-                        return [i, current]
-            current += 1
-        return None
+        hash_map = {}
+        result = []
+
+        for i, v in enumerate(nums):
+            if target - v not in hash_map:
+                hash_map[v] = i
+            elif target - v in hash_map:
+                return [i, hash_map[target-v]]
+
+
 
 
         
