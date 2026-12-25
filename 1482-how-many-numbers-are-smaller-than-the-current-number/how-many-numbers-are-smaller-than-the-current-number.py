@@ -1,17 +1,17 @@
 class Solution:
     def smallerNumbersThanCurrent(self, nums: list[int]) -> list[int]:
 
+        mydict = {}
+        temp = sorted(nums)
 
+        for i, num in enumerate(temp):
+            if num not in mydict:
+                mydict[num] = i
+            
         result = []
-
-        for i in range(len(nums)):
-            count = 0
-            for j in range(len(nums)):
-                if i == j:
-                    pass
-                elif nums[i] > nums[j]:
-                    count += 1
-            result.append(count)
+        for num in nums:
+            result.append(mydict[num])
 
         return result
-        
+
+            
